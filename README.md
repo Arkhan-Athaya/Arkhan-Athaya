@@ -1,21 +1,31 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/jakarta-still.png">
-  <img src="./assets/jakarta.svg" width="100%" alt="Arkhan at his desk in a school blazer. A commuter train passes Monas at sunset.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/jakarta-senja.png">
+  <img src="./assets/jakarta-senja.svg" width="100%" alt="Arkhan in his SMKN 20 Jakarta blazer, coding as a train passes Monas at sunset.">
 </picture>
 
 # Arkhan Athaya Sya'ban
 
-I'm a software engineering student in Jakarta. I write Rust, use Fedora every day, and make Bash shortcuts for things I keep doing by hand. Lately I've been learning how to connect a Svelte interface to Rust with Tauri.
+I'm a software engineering student in Jakarta. My laptop runs Fedora, and I usually have an ESP32 on my desk. I like figuring out how a button on a screen ends up changing something on a circuit board.
 
-### <img src="./assets/controller.svg" width="25" alt=""> &nbsp;[GameHub](https://github.com/Arkhan-Athaya/GameHub)
+## Languages I use
 
-A local web app for comparing PC game prices. I used Axum to render the pages and SQLx to query MySQL. A separate Python program reads the same database to simulate transactions.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/rust-still.svg"><img src="./assets/pixel/rust.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **Rust** · My main language for backend projects. I'm learning async Rust with Axum.
 
-### <img src="./assets/board.svg" width="25" alt=""> &nbsp;ESP32 experiments
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/bash-still.svg"><img src="./assets/pixel/bash.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **Bash** · I turn repetitive Linux setup steps into scripts and shortcuts.
 
-I've been working on a small voice assistant with an ESP32-S3, a microphone and a display. The part I keep coming back to is how to handle audio and update the screen with limited memory.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/python-still.svg"><img src="./assets/pixel/python.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **Python** · I use it for small utilities and to simulate transactions in GameHub.
 
-### <img src="./assets/books.svg" width="25" alt=""> &nbsp;Education
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/sql-still.svg"><img src="./assets/pixel/sql.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **SQL** · I write MySQL queries for game listings, prices and member data.
+
+## What I like building
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/gamehub-still.svg"><img src="./assets/pixel/gamehub.svg" width="28" height="28" align="absmiddle" alt=""></picture>&nbsp; **[GameHub](https://github.com/Arkhan-Athaya/GameHub)** helps people compare PC game prices. The Rust web app and a Python simulator share one database, so I can test how a transaction changes what a user sees.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/esp32-still.svg"><img src="./assets/pixel/esp32.svg" width="28" height="28" align="absmiddle" alt=""></picture>&nbsp; **Embedded systems** · I'm experimenting with a voice assistant on an ESP32-S3. One challenge is keeping the display responsive while the board handles audio.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/robot-still.svg"><img src="./assets/pixel/robot.svg" width="28" height="28" align="absmiddle" alt=""></picture>&nbsp; **Desktop tools and AI** · I'm learning how to connect Svelte to Rust with Tauri. I'm especially interested in how an AI assistant can use local tools while keeping the user in control.
+
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/education-still.svg"><img src="./assets/pixel/education.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; Education
 
 **SMKN 20 Jakarta** · Rekayasa Perangkat Lunak (RPL), Software Engineering<br>
 **SMPN 68 Jakarta Selatan** · Junior high school
