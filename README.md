@@ -1,51 +1,41 @@
 <picture>
-  <img src="./assets/arkhan-banner.svg" width="100%" alt="Arkhan Athaya — software engineering student and developer.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/jakarta-still.png">
+  <img src="./assets/jakarta.svg" width="100%" alt="Arkhan at his desk in a school blazer. A commuter train passes Monas at sunset.">
 </picture>
 
-<img align="right" src="./assets/arkhan-pixel.png" width="168" alt="Pixel-art portrait of Arkhan at a computer">
+# Arkhan Athaya Sya'ban
 
-## About me
+I'm a software engineering student in Jakarta. I write Rust, use Fedora every day, and make Bash shortcuts for things I keep doing by hand. Lately I've been learning how to connect a Svelte interface to Rust with Tauri.
 
-I'm Arkhan Athaya, a software engineering student from Indonesia. I enjoy understanding how software works beneath the surface, from microcontrollers and operating systems to backend services and desktop apps.
+### <img src="./assets/controller.svg" width="25" alt=""> &nbsp;[GameHub](https://github.com/Arkhan-Athaya/GameHub)
 
-**Education**
+A local web app for comparing PC game prices. I used Axum to render the pages and SQLx to query MySQL. A separate Python program reads the same database to simulate transactions.
 
-- SMPN 68 Jakarta Selatan — junior high school.
-- SMKN 20 Jakarta — Software Engineering (Rekayasa Perangkat Lunak), vocational high school.
+### <img src="./assets/board.svg" width="25" alt=""> &nbsp;ESP32 experiments
 
-<br clear="right">
+I've been working on a small voice assistant with an ESP32-S3, a microphone and a display. The part I keep coming back to is how to handle audio and update the screen with limited memory.
 
-## Engineering focus
+### <img src="./assets/books.svg" width="25" alt=""> &nbsp;Education
 
-| Area | Tools and topics |
-| :--- | :--- |
-| Systems & developer tooling | Rust, C, Bash, Linux (Fedora), OS fundamentals |
-| Backend & APIs | Axum, async Rust, HTTP, databases, Python |
-| Embedded systems | ESP32, firmware, IoT and hardware integration |
-| Desktop & interfaces | Tauri, Svelte, cross-platform applications |
-| AI engineering | Agent orchestration, tool integration, model-agnostic workflows |
+**SMKN 20 Jakarta** · Rekayasa Perangkat Lunak (RPL), Software Engineering<br>
+**SMPN 68 Jakarta Selatan** · Junior high school
 
-Rust and Linux are my main interests. I'm building my understanding through practical experiments, reading documentation, and testing ideas rather than collecting technology badges.
-
-## Public work
-
-**[GameHub](https://github.com/Arkhan-Athaya/GameHub)** — a Rust and Python web project exploring backend services, database integration, and interface design.
-
-I also maintain reference forks of [xiaozhi-esp32](https://github.com/Arkhan-Athaya/xiaozhi-esp32) and [custom-ui-](https://github.com/Arkhan-Athaya/custom-ui-) for embedded-interface exploration. Credit belongs to their respective upstream contributors.
-
-## Public code snapshot
-
-<img src="./assets/public-code.svg" width="100%" alt="Language proportions by code bytes in my original public repositories, excluding forks and this profile.">
+---
 
 <!-- public-projects:start -->
 
-| Recently updated public projects | Main language | Last push (UTC) |
-| :--- | :--- | :--- |
-| [GameHub](https://github.com/Arkhan-Athaya/GameHub) | Rust | 2026-11-30 |
-| [robotics](https://github.com/Arkhan-Athaya/robotics) | — | 2026-10-11 |
+[**Repositories**](https://github.com/Arkhan-Athaya?tab=repositories) · Rust&nbsp;93.2% · Python&nbsp;6.8%
+
+<img src="./assets/public-code.svg" width="100%" alt="Code by language in my public repositories">
+
+<details>
+<summary>Recent project updates</summary>
+
+- [GameHub](https://github.com/Arkhan-Athaya/GameHub) · 2026-11-30
+- [robotics](https://github.com/Arkhan-Athaya/robotics) · 2026-10-11
+
+<sub>Push dates are in UTC. Languages are measured by code size. Forks and this profile are excluded. [Daily workflow](https://github.com/Arkhan-Athaya/Arkhan-Athaya/actions/workflows/refresh-public-profile.yml)</sub>
+
+</details>
 
 <!-- public-projects:end -->
-
-<sub>Updated automatically by GitHub Actions using public repository metadata. Language proportions reflect code bytes, not proficiency. Forks and the profile repository are excluded.</sub>
-
-[Browse my repositories](https://github.com/Arkhan-Athaya?tab=repositories)

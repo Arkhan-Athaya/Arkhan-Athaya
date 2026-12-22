@@ -1,10 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="121" viewBox="0 0 960 121" role="img" aria-labelledby="title desc">
-<title id="title">Public code language distribution</title>
-<desc id="desc">Code bytes across original public repositories. Profile repository and forks excluded.</desc>
-<rect width="960" height="121" rx="12" fill="#111923"/>
-<rect x=".5" y=".5" width="959" height="120" rx="11.5" fill="none" stroke="#394650"/>
-<text x="34" y="34" font-family="system-ui,sans-serif" font-weight="600" font-size="18" fill="#f1e5d4">Code by language</text>
-<text x="926" y="34" text-anchor="end" font-family="ui-monospace,monospace" font-size="13" fill="#91cfc7">2 public originals</text>
-<rect x="34" y="58" width="892" height="12" rx="3" fill="#293744"/>
-<rect x="34.000" y="58" width="831.545" height="12" fill="#d79970"/><rect x="34" y="86" width="9" height="9" rx="2" fill="#d79970"/><text x="50" y="96" fill="#c6d2d7" font-family="system-ui,sans-serif" font-size="15">Rust <tspan fill="#8fa2ad">93.2%</tspan></text><rect x="865.545" y="58" width="60.455" height="12" fill="#7fb8d0"/><rect x="332" y="86" width="9" height="9" rx="2" fill="#7fb8d0"/><text x="348" y="96" fill="#c6d2d7" font-family="system-ui,sans-serif" font-size="15">Python <tspan fill="#8fa2ad">6.8%</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="12" viewBox="0 0 1000 12">
+<title>Rust 93.2% · Python 6.8%</title>
+<defs><pattern id="gaps" width="10" height="12" patternUnits="userSpaceOnUse"><rect width="9" height="12" fill="white"/></pattern><mask id="pixels"><rect width="1000" height="12" fill="url(#gaps)"/></mask></defs>
+<g mask="url(#pixels)"><rect x="0.0000" width="932.2256" height="12" fill="#F58459"/><rect x="932.2256" width="67.7744" height="12" fill="#817BCE"/></g>
 </svg>
