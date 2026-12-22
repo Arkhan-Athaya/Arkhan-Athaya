@@ -1,15 +1,19 @@
 <picture>
-  <img src="./assets/od1c-banner.svg" width="100%" alt="OD1C — Arkhan, software engineering student. Animated pixel-art developer studio.">
+  <img src="./assets/arkhan-banner.svg" width="100%" alt="Arkhan Athaya — software engineering student and developer.">
 </picture>
+
+<img align="right" src="./assets/arkhan-pixel.png" width="168" alt="Pixel-art portrait of Arkhan at a computer">
 
 ## About me
 
-I'm Arkhan (OD1C), a software engineering student from Indonesia. I enjoy understanding how software works beneath the surface, from microcontrollers and operating systems to backend services and desktop apps.
+I'm Arkhan Athaya, a software engineering student from Indonesia. I enjoy understanding how software works beneath the surface, from microcontrollers and operating systems to backend services and desktop apps.
 
 **Education**
 
-- Junior high school (SMP) — completed.
-- Vocational high school (SMK) — currently studying Software Engineering (Rekayasa Perangkat Lunak).
+- SMPN 68 Jakarta Selatan — junior high school.
+- SMKN 20 Jakarta — Software Engineering (Rekayasa Perangkat Lunak), vocational high school.
+
+<br clear="right">
 
 ## Engineering focus
 
