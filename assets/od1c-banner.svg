@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="370" viewBox="0 0 1120 370" role="img" aria-labelledby="title desc">
+  <title id="title">OD1C — Arkhan</title>
+  <desc id="desc">A dark technical banner with a custom microchip and terminal illustration. Software engineering student interested in Rust, Linux, and embedded systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#151C25"/><stop offset="1" stop-color="#0C1118"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#27323E"/><stop offset="1" stop-color="#141B23"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#85A4B7" opacity=".16"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1120" height="370" rx="18"/></clipPath>
+    <style>
+      .mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+      .sans{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+      @media(prefers-reduced-motion:no-preference){
+        .signal{animation:pulse 3.6s ease-in-out infinite}
+        @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1120" height="370" fill="url(#bg)"/>
+    <path fill="url(#dots)" d="M548 0h572v370H548z"/>
+    <path d="M0 19V0h22M1098 0h22v20M0 350v20h20M1100 370h20v-20" stroke="#526371" stroke-width="2" fill="none"/>
+    <path d="M32 50H1088M32 311H1088" stroke="#2B3745"/>
+    <path d="M640 50V311" stroke="#283541" stroke-dasharray="3 8"/>
+    <text x="42" y="33" font-size="15" class="mono" fill="#9AAEBD" letter-spacing="1.5">ARKHAN / OD1C</text>
+    <g transform="translate(965,22)">
+      <circle r="5" cx="0" cy="5" fill="#80BB9D" class="signal"/>
+      <text x="13" y="10" class="mono" font-size="13" fill="#AABEC9">BUILD MODE</text>
+    </g>
+    <rect x="43" y="83" width="32" height="3" rx="1.5" fill="#F4A970"/>
+    <text x="43" y="111" class="mono" fill="#F4A970" font-size="15" letter-spacing="1.6">SOFTWARE ENGINEERING STUDENT</text>
+    <text x="36" y="211" class="mono" font-size="116" font-weight="700" letter-spacing="-7" fill="#EEF2F5">OD<tspan fill="#F4A970">1</tspan>C<tspan fill="#8BCAD9" font-size="74">_</tspan></text>
+    <text x="43" y="251" class="sans" fill="#D1DCE5" font-size="27" font-weight="600">From systems to interfaces.</text>
+    <text x="43" y="283" class="sans" fill="#9AAEBD" font-size="19">Build. Understand. Refine.</text>
+    <!-- Circuit board lines -->
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M681 118h72l19 19h19M671 167h83l18 18h19M685 256h63l24-24h20M768 62v26l32 32M916 62v28l-19 25M1029 78v34l-40 40h-26M1047 169h-46l-38 38M1050 268h-54l-33-33M831 264v28M879 264v30" stroke="#37606F" stroke-width="2"/>
+      <path d="M690 118h63l19 19h19M1047 169h-46l-38 38" class="signal" stroke="#85C7D5" stroke-width="2.4" stroke-dasharray="12 11"/>
+      <path d="M685 256h63l24-24h20M916 62v28l-19 25" stroke="#ECA16E" stroke-width="2" opacity=".8"/>
+    </g>
+    <g fill="#101821" stroke="#5A8190" stroke-width="2">
+      <circle cx="681" cy="118" r="5"/><circle cx="671" cy="167" r="5"/><circle cx="685" cy="256" r="5"/>
+      <circle cx="768" cy="62" r="5"/><circle cx="916" cy="62" r="5"/><circle cx="1029" cy="78" r="5"/>
+      <circle cx="1047" cy="169" r="5"/><circle cx="1050" cy="268" r="5"/><circle cx="831" cy="292" r="5"/><circle cx="879" cy="294" r="5"/>
+    </g>
+    <!-- Microchip pins -->
+    <g fill="#8E9AA3">
+      <rect x="783" y="135" width="16" height="7" rx="2"/><rect x="783" y="158" width="16" height="7" rx="2"/><rect x="783" y="181" width="16" height="7" rx="2"/><rect x="783" y="204" width="16" height="7" rx="2"/><rect x="783" y="227" width="16" height="7" rx="2"/>
+      <rect x="953" y="135" width="16" height="7" rx="2"/><rect x="953" y="158" width="16" height="7" rx="2"/><rect x="953" y="181" width="16" height="7" rx="2"/><rect x="953" y="204" width="16" height="7" rx="2"/><rect x="953" y="227" width="16" height="7" rx="2"/>
+      <rect x="826" y="104" width="7" height="16" rx="2"/><rect x="850" y="104" width="7" height="16" rx="2"/><rect x="874" y="104" width="7" height="16" rx="2"/><rect x="898" y="104" width="7" height="16" rx="2"/><rect x="922" y="104" width="7" height="16" rx="2"/>
+      <rect x="826" y="254" width="7" height="16" rx="2"/><rect x="850" y="254" width="7" height="16" rx="2"/><rect x="874" y="254" width="7" height="16" rx="2"/><rect x="898" y="254" width="7" height="16" rx="2"/><rect x="922" y="254" width="7" height="16" rx="2"/>
+    </g>
+    <rect x="796" y="116" width="160" height="142" rx="14" fill="url(#chip)" stroke="#71838F" stroke-width="2"/>
+    <circle cx="812" cy="132" r="3.5" fill="#F4A970"/>
+    <rect x="808" y="139" width="136" height="95" rx="7" fill="#131B25" stroke="#405260"/>
+    <path d="M808 160h136" stroke="#405260"/>
+    <circle cx="818" cy="149" r="2.5" fill="#F4A970"/><circle cx="827" cy="149" r="2.5" fill="#8AB6C3"/><circle cx="836" cy="149" r="2.5" fill="#7B8D99"/>
+    <path d="m833 181 15 12-15 12" stroke="#F4A970" stroke-width="5.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M858 205h28" stroke="#90D1DC" stroke-width="5.2" stroke-linecap="round"/>
+    <text x="876" y="250" class="mono" fill="#A1B3BE" text-anchor="middle" font-size="10" letter-spacing="2">OD1C</text>
+    <!-- bottom labels -->
+    <g class="mono" font-size="16" fill="#BBCBD6">
+      <text x="43" y="342">RUST</text><circle cx="105" cy="336" r="3" fill="#F4A970"/>
+      <text x="122" y="342">LINUX</text><circle cx="187" cy="336" r="3" fill="#8BCAD9"/>
+      <text x="204" y="342">EMBEDDED SYSTEMS</text><circle cx="385" cy="336" r="3" fill="#8BCAD9"/>
+      <text x="402" y="342">DEV TOOLS</text>
+    </g>
+    <text x="1076" y="341" text-anchor="end" class="mono" font-size="13" fill="#8196A5" letter-spacing="1.2">INDONESIA · OPEN SOURCE</text>
+  </g>
+  <rect x=".5" y=".5" width="1119" height="369" rx="17.5" fill="none" stroke="#42515E"/>
+</svg>
