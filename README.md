@@ -1,4 +1,4 @@
-<a href="./assets/arkhan.png" title="View the pixel portrait"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/monas.png"><img src="./assets/monas.svg" width="100%" alt="A student in a dark blazer works on a laptop. A commuter train passes Monas at sunset."></picture></a>
+<a href="./assets/arkhan.png" title="View the pixel portrait"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/senja.png"><img src="./assets/senja.svg" width="100%" alt="A student in a dark blazer works on a laptop. A commuter train passes Monas at sunset."></picture></a>
 
 # Arkhan Athaya Sya'ban
 
