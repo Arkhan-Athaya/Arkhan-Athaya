@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/jakarta-senja.png">
-  <img src="./assets/jakarta-senja.svg" width="100%" alt="Arkhan in his SMKN 20 Jakarta blazer, coding as a train passes Monas at sunset.">
-</picture>
+<a href="./assets/arkhan.png" title="View the blazer and school crest up close"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/monas.png"><img src="./assets/monas.svg" width="100%" alt="Arkhan Athaya Sya'ban wearing his SMKN 20 Jakarta blazer. A commuter train passes Monas at sunset."></picture></a>
 
 # Arkhan Athaya Sya'ban
 
@@ -9,21 +6,21 @@ I'm a software engineering student in Jakarta. My laptop runs Fedora, and I usua
 
 ## Languages I use
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/rust-still.svg"><img src="./assets/pixel/rust.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **Rust** · My main language for backend projects. I'm learning async Rust with Axum.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/rust-still.svg"><img src="./assets/pixel/rust.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **Rust** · My go-to language for backend code. I'm learning how async I/O works.
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/bash-still.svg"><img src="./assets/pixel/bash.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **Bash** · I turn repetitive Linux setup steps into scripts and shortcuts.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/python-still.svg"><img src="./assets/pixel/python.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **Python** · I use it for small utilities and to simulate transactions in GameHub.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/python-still.svg"><img src="./assets/pixel/python.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **Python** · I write small utilities and generate test data.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/sql-still.svg"><img src="./assets/pixel/sql.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **SQL** · I write MySQL queries for game listings, prices and member data.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/sql-still.svg"><img src="./assets/pixel/sql.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; **SQL** · I use MySQL to join tables and check how records change.
 
-## What I like building
+## What interests me
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/gamehub-still.svg"><img src="./assets/pixel/gamehub.svg" width="28" height="28" align="absmiddle" alt=""></picture>&nbsp; **[GameHub](https://github.com/Arkhan-Athaya/GameHub)** helps people compare PC game prices. The Rust web app and a Python simulator share one database, so I can test how a transaction changes what a user sees.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/controller-still.svg"><img src="./assets/pixel/controller.svg" width="28" height="28" align="absmiddle" alt=""></picture>&nbsp; **Game development** · I like tuning movement until a jump or a turn feels right.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/esp32-still.svg"><img src="./assets/pixel/esp32.svg" width="28" height="28" align="absmiddle" alt=""></picture>&nbsp; **Embedded systems** · I'm experimenting with a voice assistant on an ESP32-S3. One challenge is keeping the display responsive while the board handles audio.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/esp32-still.svg"><img src="./assets/pixel/esp32.svg" width="28" height="28" align="absmiddle" alt=""></picture>&nbsp; **Embedded systems** · I enjoy figuring out how much a microcontroller can do with very little memory.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/robot-still.svg"><img src="./assets/pixel/robot.svg" width="28" height="28" align="absmiddle" alt=""></picture>&nbsp; **Desktop tools and AI** · I'm learning how to connect Svelte to Rust with Tauri. I'm especially interested in how an AI assistant can use local tools while keeping the user in control.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/robot-still.svg"><img src="./assets/pixel/robot.svg" width="28" height="28" align="absmiddle" alt=""></picture>&nbsp; **Robotics and AI** · I'm curious about how machines turn noisy sensor readings into decisions.
 
 ## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel/education-still.svg"><img src="./assets/pixel/education.svg" width="26" height="26" align="absmiddle" alt=""></picture>&nbsp; Education
 
@@ -32,20 +29,12 @@ I'm a software engineering student in Jakarta. My laptop runs Fedora, and I usua
 
 ---
 
-<!-- public-projects:start -->
+<!-- language-stats:start -->
 
-[**Repositories**](https://github.com/Arkhan-Athaya?tab=repositories) · Rust&nbsp;93.2% · Python&nbsp;6.8%
+**Public code by language** · Rust&nbsp;93.2% · Python&nbsp;6.8%
 
-<img src="./assets/public-code.svg" width="100%" alt="Code by language in my public repositories">
+<img src="./assets/public-code.svg" width="100%" alt="Language distribution by code size">
 
-<details>
-<summary>Recent project updates</summary>
+<sub>Measured by code size, excluding forks and this profile. [Updated daily](https://github.com/Arkhan-Athaya/Arkhan-Athaya/actions/workflows/refresh-public-profile.yml)</sub>
 
-- [GameHub](https://github.com/Arkhan-Athaya/GameHub) · 2026-11-30
-- [robotics](https://github.com/Arkhan-Athaya/robotics) · 2026-10-11
-
-<sub>Push dates are in UTC. Languages are measured by code size. Forks and this profile are excluded. [Daily workflow](https://github.com/Arkhan-Athaya/Arkhan-Athaya/actions/workflows/refresh-public-profile.yml)</sub>
-
-</details>
-
-<!-- public-projects:end -->
+<!-- language-stats:end -->
