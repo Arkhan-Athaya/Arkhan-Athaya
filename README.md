@@ -1,38 +1,47 @@
 <picture>
-  <img alt="OD1C — Software engineering student. From systems to interfaces." src="./assets/od1c-banner.svg" width="100%">
+  <img src="./assets/od1c-banner.svg" width="100%" alt="OD1C — Arkhan, software engineering student. Animated pixel-art developer studio.">
 </picture>
 
-# Hi, I'm Arkhan (OD1C)
+## About me
 
-I'm a software engineering student from Indonesia, exploring the layers between hardware and software. I enjoy understanding how systems work, building practical developer tools, and making the underlying technology easier to use.
+I'm Arkhan (OD1C), a software engineering student from Indonesia. I enjoy understanding how software works beneath the surface, from microcontrollers and operating systems to backend services and desktop apps.
 
-Rust and Linux are my main interests. I'm currently learning backend engineering, embedded development, and how to build desktop applications that integrate AI agents with real workflows.
+**Education**
 
-## Engineering workbench
+- Junior high school (SMP) — completed.
+- Vocational high school (SMK) — currently studying Software Engineering (Rekayasa Perangkat Lunak).
 
-<img alt="Systems: Rust, C, Linux. Hardware: ESP32 and IoT. Backend: Axum and Python. Interfaces: Svelte and Tauri." src="./assets/workbench.svg" width="100%">
+## Engineering focus
 
-| Area | What I'm exploring |
+| Area | Tools and topics |
 | :--- | :--- |
-| **Systems & developer tools** | Rust, C, shell scripting, Linux, operating-system fundamentals |
-| **Embedded & robotics** | ESP32, IoT, firmware, and hardware-software integration |
-| **Backend engineering** | Axum, HTTP APIs, async Rust, databases, and agent integration |
-| **Desktop development** | Tauri, Svelte, accessible interfaces, and cross-platform tooling |
+| Systems & developer tooling | Rust, C, Bash, Linux (Fedora), OS fundamentals |
+| Backend & APIs | Axum, async Rust, HTTP, databases, Python |
+| Embedded systems | ESP32, firmware, IoT and hardware integration |
+| Desktop & interfaces | Tauri, Svelte, cross-platform applications |
+| AI engineering | Agent orchestration, tool integration, model-agnostic workflows |
 
-## Public projects & research
+Rust and Linux are my main interests. I'm building my understanding through practical experiments, reading documentation, and testing ideas rather than collecting technology badges.
 
-- **[GameHub](https://github.com/Arkhan-Athaya/GameHub)** — a Rust and Python web development project exploring backend services, database integration, and interface design.
-- **Embedded exploration** — [xiaozhi-esp32](https://github.com/Arkhan-Athaya/xiaozhi-esp32) and [custom-ui-](https://github.com/Arkhan-Athaya/custom-ui-) are forks I keep as references for ESP32 voice assistants and embedded interfaces. Credit belongs to the original projects and contributors.
+## Public work
 
-## Currently learning
+**[GameHub](https://github.com/Arkhan-Athaya/GameHub)** — a Rust and Python web project exploring backend services, database integration, and interface design.
 
-- Rust backend fundamentals and async programming
-- Local-first desktop applications and cross-platform development
-- Model-agnostic agent systems, tool integration, and permission boundaries
-- Embedded systems and operating-system concepts
+I also maintain reference forks of [xiaozhi-esp32](https://github.com/Arkhan-Athaya/xiaozhi-esp32) and [custom-ui-](https://github.com/Arkhan-Athaya/custom-ui-) for embedded-interface exploration. Credit belongs to their respective upstream contributors.
 
-## My approach
+## Public code snapshot
 
-I like to understand the fundamentals, build small experiments, inspect the results, and improve from there. I'm interested in engineering software that is useful, maintainable, and lightweight.
+<img src="./assets/public-code.svg" width="100%" alt="Language proportions by code bytes in my original public repositories, excluding forks and this profile.">
 
-[Explore my repositories →](https://github.com/Arkhan-Athaya?tab=repositories)
+<!-- public-projects:start -->
+
+| Recently updated public projects | Main language | Last push (UTC) |
+| :--- | :--- | :--- |
+| [GameHub](https://github.com/Arkhan-Athaya/GameHub) | Rust | 2026-11-30 |
+| [robotics](https://github.com/Arkhan-Athaya/robotics) | — | 2026-10-11 |
+
+<!-- public-projects:end -->
+
+<sub>Updated automatically by GitHub Actions using public repository metadata. Language proportions reflect code bytes, not proficiency. Forks and the profile repository are excluded.</sub>
+
+[Browse my repositories](https://github.com/Arkhan-Athaya?tab=repositories)
